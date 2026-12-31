@@ -1,0 +1,616 @@
+route,airline,date,days_before_departure,price
+Lahore-Karachi,GreenJet,2025-12-07,59,
+Lahore-Karachi,BlueWing,2025-03-29,38,
+Karachi-Quetta,SkyPak,2025-08-01,31,25900
+lahore - karachi,BlueWing,2025-08-18,38,23700
+Lahore-Islamabad,CityHop,2025-09-15,57,10900
+Islamabad-Karachi,GreenJet,2025-04-12,37,24200
+Lahore-Dubai,BlueWing,2025-05-02,55,61700
+Karachi-Quetta,CityHop,2025-03-02,52,17300
+Karachi-Quetta,BLUEWING,2025-10-15,10,20700
+Lahore-Islamabad,,2025-01-07,7,15800
+Lahore-Dubai,SkyPak,2025-07-27,15,94800
+Lahore-Islamabad,SkyPak,2025-08-07,14,20400
+Karachi-Quetta,SkyPak,2025-03-20,16,19600
+Karachi-Quetta, bluewing ,2025-10-10,29,17800
+Islamabad-Karachi,GreenJet,2025-03-08,8,
+Lahore-Islamabad,BlueWing,2025-06-22,3,23200
+Karachi-Quetta,CityHop,2025-09-27,20,15900
+Lahore-Islamabad,SkyPak,16/01/2025,52,16800
+Lahore-Islamabad,CityHop,2025-05-24,46,12800
+karachi - quetta,GreenJet,2025-12-10,24,22600
+Lahore-Karachi, skypak ,2025-11-13,53,25400
+Lahore-Islamabad,BlueWing,2025-12-18,17,19600
+Lahore-Islamabad,CityHop,2025-01-13,10,11700
+Lahore-Karachi,CITYHOP,2025-04-22,29,17300
+Islamabad-Karachi,SkyPak,03/05/2025,2,47500
+Lahore-Karachi,BlueWing,2025-07-01,4,35100
+Lahore-Dubai,SkyPak,2025-10-23,42,58500
+Karachi-Quetta,CityHop,2025-03-02,52,17300
+Lahore-Islamabad,GreenJet,2025-02-22,51,12400
+Islamabad-Karachi,SkyPak,2025-11-09,11,"PKR 38,700"
+Lahore-Islamabad,BlueWing,2025-08-30,25,18300
+Lahore-Dubai,CityHop,28/01/2025,2,56700
+Lahore-Islamabad, greenjet ,2025-01-12,39,13800
+Karachi-Quetta,BlueWing,2025-07-26,6,29600
+Lahore-Dubai,SkyPak,2025-07-22,42,76300
+Lahore-Dubai,CityHop,09/01/2025,57,48400
+Karachi-Quetta,GreenJet,2025-06-02,31,22200
+Lahore-Dubai,GreenJet,2025-12-18,35,67000
+Lahore-Islamabad,GreenJet,2025-12-05,53,17400
+Lahore-Dubai,BlueWing,2025-08-31,36,"PKR 74,200"
+Lahore-Karachi,GreenJet,2025-11-12,53,18300
+Lahore-Dubai,SkyPak,2025-07-22,42,76300
+Karachi-Quetta,SkyPak,2025-12-08,15,28500
+Karachi-Quetta,SkyPak,2025-11-06,13,20800
+Islamabad-Karachi,BlueWing,2025-12-04,52,"PKR 28,600"
+Lahore-Dubai,CityHop,24/04/2025,50,50600
+Islamabad-Karachi,BlueWing,2025-04-25,35,26800
+Lahore-Dubai,BlueWing,2025-05-16,46,"PKR 59,100"
+Lahore-Karachi, cityhop ,2025-11-03,9,20100
+Lahore-Islamabad,GreenJet,2025-01-14,17,14300
+Islamabad-Karachi,GreenJet,2025-02-18,7,26100
+lahore - islamabad,SkyPak,2025-01-06,9,18100
+lahore - karachi,BlueWing,2025-09-26,25,24300
+Lahore-Karachi,CityHop,14/05/2025,53,18000
+Islamabad-Karachi,GreenJet,2025-07-07,15,26500
+Karachi-Quetta,BLUEWING,2025-12-20,43,23300
+Karachi-Quetta,CityHop,2025-06-18,37,"PKR 17,600"
+Karachi-Quetta,SKYPAK,2025-04-11,53,20800
+Lahore-Karachi,SkyPak,2025-06-10,24,31200
+Karachi-Quetta,CITYHOP,2025-06-14,22,22400
+lahore - islamabad,BlueWing,2025-08-30,45,15300
+Karachi-Quetta,SkyPak,2025-12-03,9,28800
+Lahore-Karachi,CityHop,2025-03-24,54,"PKR 17,700"
+Karachi-Quetta,GREENJET,2025-10-31,27,17900
+Islamabad-Karachi,CITYHOP,2025-10-05,30,20900
+Lahore-Dubai,CityHop,2025-12-09,40,"PKR 54,300"
+Karachi-Quetta,BlueWing,2025-12-30,17,23400
+Lahore-Islamabad,CityHop,06/06/2025,20,14900
+Karachi-Quetta,GreenJet,2025-03-02,26,"PKR 18,500"
+Karachi-Quetta,BLUEWING,2025-07-18,10,30600
+Karachi-Quetta, skypak ,2025-04-29,25,22300
+Karachi-Quetta,SkyPak,2025-10-25,45,22500
+Lahore-Dubai,BlueWing,2025-05-07,55,55400
+Lahore-Dubai,SkyPak,30/06/2025,19,79000
+Lahore-Dubai,BLUEWING,2025-02-02,56,63800
+Lahore-Islamabad,CityHop,2025-06-17,27,"PKR 14,700"
+Karachi-Quetta,GreenJet,20/04/2025,52,17000
+Karachi-Quetta,GreenJet,2025-10-23,37,15200
+Lahore-Islamabad,GreenJet,2025-07-29,11,17300
+karachi - quetta,CityHop,2025-08-20,40,16100
+Karachi-Quetta,BlueWing,2025-12-24,14,28300
+Lahore-Karachi,BlueWing,2025-07-22,9,33700
+Lahore-Karachi,SkyPak,2025-08-18,17,29600
+Lahore-Islamabad,GreenJet,2025-07-18,53,15100
+Lahore-Islamabad,SkyPak,2025-08-31,60,"PKR 20,100"
+Lahore-Dubai,GreenJet,15/10/2025,46,45300
+lahore - islamabad,GreenJet,2025-07-22,29,16800
+Lahore-Karachi,BlueWing,2025-05-14,51,23600
+karachi - quetta,BlueWing,2025-08-20,58,16600
+Islamabad-Karachi,BlueWing,2025-02-08,60,25300
+Lahore-Islamabad,SkyPak,2025-03-31,45,"PKR 16,500"
+karachi - quetta,SkyPak,2025-11-16,49,22200
+Islamabad-Karachi,GreenJet,2025-10-21,20,23900
+Lahore-Karachi,SkyPak,16/12/2025,21,25800
+Lahore-Dubai, greenjet ,2025-09-06,31,53700
+Lahore-Karachi,BlueWing,2025-10-09,41,"PKR 21,700"
+Lahore-Karachi,CityHop,2025-11-04,53,"PKR 17,400"
+lahore - islamabad,CityHop,2025-09-19,56,10800
+Karachi-Quetta,,2025-07-10,10,20600
+Karachi-Quetta,SkyPak,2025-01-16,40,21600
+lahore - dubai,BlueWing,2025-09-13,28,64700
+Karachi-Quetta,CityHop,2025-10-07,57,14600
+Islamabad-Karachi,SkyPak,2025-07-23,32,32400
+Lahore-Dubai,GreenJet,2025-05-13,39,
+Lahore-Islamabad,CityHop,2025-09-30,29,
+Lahore-Islamabad,BlueWing,28/04/2025,29,13300
+Lahore-Islamabad,GreenJet,2025-03-15,33,16200
+lahore - dubai,SkyPak,2025-09-05,24,70600
+karachi - quetta,SkyPak,2025-02-25,36,18400
+Lahore-Karachi, bluewing ,2025-12-03,45,25300
+Islamabad-Karachi,GreenJet,25/11/2025,4,29600
+Lahore-Karachi,SkyPak,04/07/2025,40,33000
+Lahore-Islamabad,CityHop,2025-02-25,27,9700
+Lahore-Karachi,CityHop,2025-06-10,52,20300
+Karachi-Quetta,SkyPak,2025-02-08,56,19300
+Lahore-Islamabad,SkyPak,02/07/2025,15,25600
+Karachi-Quetta,BlueWing,2025-07-10,47,22200
+Karachi-Quetta,SKYPAK,2025-10-29,57,20100
+Lahore-Karachi,BlueWing,01/12/2025,5,33700
+Lahore-Islamabad,GreenJet,2025-10-20,28,13500
+Lahore-Karachi,CityHop,2025-06-21,27,23600
+Lahore-Karachi,CityHop,2025-06-10,16,26100
+Lahore-Islamabad,CityHop,05/06/2025,54,15300
+Lahore-Karachi,GREENJET,2025-09-14,40,22000
+Lahore-Dubai,SkyPak,2025-06-27,6,108100
+Lahore-Dubai,SkyPak,2025-04-20,40,79500
+Lahore-Islamabad,CityHop,2025-02-03,36,
+Karachi-Quetta,SkyPak,2025-06-16,48,26700
+Lahore-Islamabad,BlueWing,2025-03-02,29,15000
+Karachi-Quetta,,2025-08-09,23,20300
+Lahore-Dubai,CityHop,2025-06-20,10,59500
+Islamabad-Karachi,CityHop,22/11/2025,28,20900
+islamabad - karachi,GreenJet,2025-10-18,9,24600
+Lahore-Karachi, skypak ,2025-09-03,41,23200
+Lahore-Karachi,CityHop,2025-09-12,46,17100
+Lahore-Islamabad, bluewing ,2025-06-20,28,17500
+Islamabad-Karachi,SkyPak,2025-05-19,38,28900
+Lahore-Islamabad,SkyPak,2025-11-27,7,"PKR 18,900"
+Lahore-Dubai,BlueWing,12/10/2025,38,53400
+Islamabad-Karachi,CityHop,2025-04-11,55,21700
+Lahore-Islamabad,CityHop,2025-01-19,24,12500
+Lahore-Karachi,CITYHOP,2025-11-03,31,19700
+Islamabad-Karachi,CityHop,2025-02-21,18,19700
+Lahore-Islamabad,SkyPak,2025-07-19,37,20700
+Lahore-Islamabad,BlueWing,2025-06-26,25,18500
+Karachi-Quetta,GreenJet,15/03/2025,36,17600
+Lahore-Karachi,SkyPak,2025-04-11,50,27100
+Lahore-Karachi,CityHop,2025-01-03,15,"PKR 21,300"
+Lahore-Islamabad,GreenJet,2025-07-02,19,16500
+Islamabad-Karachi,BlueWing,2025-01-12,34,"PKR 21,300"
+Lahore-Karachi,GreenJet,25/03/2025,21,22300
+Lahore-Islamabad,SkyPak,2025-07-19,44,20500
+Karachi-Quetta,CityHop,2025-07-22,1,23900
+Lahore-Islamabad,CityHop,2025-08-07,4,14700
+Karachi-Quetta,SkyPak,2025-04-08,8,26600
+Lahore-Islamabad, bluewing ,2025-03-07,25,15700
+Lahore-Islamabad,SkyPak,17/12/2025,46,19200
+Lahore-Islamabad, skypak ,2025-08-13,35,18700
+lahore - islamabad,GreenJet,2025-09-12,29,11400
+Lahore-Dubai,CityHop,17/08/2025,27,55200
+Lahore-Islamabad,SkyPak,2025-01-08,6,19900
+Islamabad-Karachi,SkyPak,2025-02-12,50,24100
+Karachi-Quetta,BlueWing,2025-10-14,12,17300
+Lahore-Islamabad,BLUEWING,2025-07-09,56,17600
+Lahore-Islamabad,SKYPAK,2025-12-15,49,22900
+Islamabad-Karachi,BlueWing,2025-11-23,60,"PKR 26,900"
+Karachi-Quetta,BlueWing,13/10/2025,47,17900
+Karachi-Quetta,BlueWing,2025-04-12,14,22200
+Lahore-Dubai,BlueWing,2025-06-11,8,80500
+Lahore-Dubai,SKYPAK,2025-11-09,55,75000
+Lahore-Dubai,CityHop,2025-10-04,6,58000
+Lahore-Karachi,CITYHOP,2025-07-04,12,25200
+Lahore-Karachi,CityHop,2025-11-24,9,23900
+Lahore-Karachi,CityHop,2025-09-27,5,"PKR 23,500"
+Lahore-Karachi,GreenJet,2025-12-05,17,31100
+Lahore-Islamabad,GreenJet,2025-12-05,53,17400
+Karachi-Quetta,BlueWing,2025-09-26,41,17100
+Lahore-Karachi,SkyPak,2025-07-11,9,
+Lahore-Dubai,CityHop,13/04/2025,35,49100
+Lahore-Karachi,SkyPak,2025-12-30,51,31400
+Islamabad-Karachi,CityHop,2025-12-20,28,28900
+Karachi-Quetta,BlueWing,21/09/2025,21,19700
+Lahore-Islamabad,CityHop,2025-10-31,33,"PKR 11,900"
+lahore - dubai,CityHop,2025-07-31,58,63100
+Islamabad-Karachi,SkyPak,04/05/2025,17,28900
+Lahore-Dubai,SkyPak,29/06/2025,58,79500
+Karachi-Quetta,SkyPak,2025-10-14,7,24800
+Islamabad-Karachi,BlueWing,2025-06-18,41,28200
+Lahore-Islamabad,CityHop,2025-03-29,13,"PKR 13,300"
+Lahore-Islamabad,GREENJET,2025-02-09,58,11800
+Karachi-Quetta,GreenJet,16/06/2025,28,18500
+Lahore-Islamabad,CITYHOP,2025-12-07,24,15500
+Lahore-Islamabad,GreenJet,2025-05-01,14,
+Lahore-Islamabad,SkyPak,2025-01-08,6,19900
+Lahore-Karachi,GreenJet,2025-02-17,57,19000
+Karachi-Quetta,SkyPak,2025-09-20,51,"PKR 18,600"
+Lahore-Karachi,GreenJet,2025-05-13,55,22100
+Karachi-Quetta,GreenJet,22/09/2025,2,21100
+Islamabad-Karachi,GreenJet,2025-10-26,4,30200
+Karachi-Quetta,SkyPak,2025-09-23,33,"PKR 20,100"
+Karachi-Quetta,SkyPak,2025-07-05,43,26600
+Karachi-Quetta,BlueWing,2025-03-05,24,20200
+Lahore-Dubai,SkyPak,2025-08-15,58,664000
+lahore - islamabad,BlueWing,2025-01-10,18,15200
+Lahore-Dubai,CityHop,2025-10-07,2,51700
+Lahore-Islamabad,GREENJET,2025-05-30,60,14900
+Karachi-Quetta,CityHop,16/06/2025,40,17700
+Lahore-Karachi,,2025-06-21,47,32600
+Karachi-Quetta,SkyPak,2025-09-19,54,21100
+Lahore-Karachi,CityHop,2025-06-01,32,27100
+Karachi-Quetta,SkyPak,29/12/2025,30,22300
+Lahore-Dubai,CityHop,2025-12-04,21,58900
+Lahore-Dubai,SkyPak,2025-04-09,19,71900
+lahore - islamabad,BlueWing,2025-06-30,24,15800
+Karachi-Quetta,SkyPak,2025-05-16,59,21100
+Lahore-Dubai, skypak ,2025-10-12,18,69500
+Karachi-Quetta,CityHop,2025-08-10,18,"PKR 18,000"
+karachi - quetta,SkyPak,2025-12-08,15,27300
+lahore - dubai,CityHop,2025-04-28,47,50400
+Islamabad-Karachi,GreenJet,2025-10-17,38,21800
+lahore - karachi,GreenJet,2025-02-09,18,17800
+Lahore-Islamabad,GreenJet,2025-12-12,37,150000
+Lahore-Dubai, greenjet ,2025-07-12,15,75600
+Lahore-Islamabad,CityHop,24/02/2025,48,10800
+Islamabad-Karachi,SkyPak,2025-10-30,19,27000
+Lahore-Islamabad,GreenJet,2025-04-24,11,13600
+Karachi-Quetta, cityhop ,2025-08-27,28,19200
+Islamabad-Karachi,,2025-08-24,55,22800
+Islamabad-Karachi,SkyPak,2025-05-13,28,"PKR 25,300"
+Lahore-Dubai,GreenJet,2025-01-10,31,48900
+Lahore-Islamabad,CityHop,2025-04-27,3,15200
+Karachi-Quetta,CityHop,2025-04-14,50,17300
+Islamabad-Karachi,SkyPak,2025-01-14,38,"PKR 26,400"
+Karachi-Quetta,BLUEWING,2025-04-28,23,16300
+Lahore-Karachi,GreenJet,2025-04-04,27,"PKR 22,700"
+Lahore-Karachi,SkyPak,2025-03-28,33,30100
+Islamabad-Karachi,GreenJet,2025-03-12,21,23500
+Lahore-Karachi,CityHop,28/02/2025,21,19100
+Lahore-Dubai,SkyPak,2025-03-05,45,71700
+Lahore-Islamabad,GreenJet,2025-06-08,33,18200
+Lahore-Islamabad,GREENJET,2025-02-21,30,10900
+Lahore-Karachi, cityhop ,2025-10-04,28,18500
+Lahore-Karachi,GreenJet,29/01/2025,25,21600
+islamabad - karachi,CityHop,2025-11-23,55,21000
+Lahore-Dubai,BLUEWING,2025-12-21,21,81500
+Lahore-Karachi,SkyPak,2025-11-27,22,30300
+Karachi-Quetta,GreenJet,2025-08-23,45,"PKR 18,000"
+Karachi-Quetta,BLUEWING,2025-03-29,39,19400
+Lahore-Dubai,BLUEWING,2025-03-07,11,82900
+Lahore-Dubai,CityHop,2025-04-01,10,"PKR 49,200"
+lahore - dubai,BlueWing,2025-05-26,54,53400
+Islamabad-Karachi, bluewing ,2025-12-19,6,42400
+Karachi-Quetta,CityHop,2025-07-08,13,20800
+Lahore-Islamabad,GREENJET,2025-09-20,40,13600
+Lahore-Islamabad,GREENJET,2025-07-01,7,17300
+Lahore-Islamabad,CityHop,2025-11-03,1,17000
+Lahore-Karachi,CITYHOP,2025-12-08,57,22900
+Lahore-Dubai, bluewing ,2025-02-13,11,70000
+Lahore-Dubai, cityhop ,2025-07-04,20,67100
+Lahore-Karachi,SKYPAK,2025-11-20,14,26300
+Islamabad-Karachi,SkyPak,2025-04-16,43,29200
+Lahore-Islamabad,CityHop,2025-08-12,20,12400
+Lahore-Karachi,BLUEWING,2025-04-13,37,27100
+Lahore-Dubai,GREENJET,2025-07-02,48,61900
+Lahore-Islamabad,SkyPak,2025-06-08,59,18400
+Islamabad-Karachi,CityHop,2025-09-05,45,19400
+Lahore-Islamabad,GreenJet,2025-02-14,60,"PKR 12,400"
+Lahore-Karachi,BlueWing,2025-08-30,50,25000
+Lahore-Dubai,CITYHOP,2025-06-18,4,72000
+Islamabad-Karachi,BlueWing,2025-06-11,59,"PKR 29,800"
+Karachi-Quetta,GreenJet,2025-01-29,22,"PKR 16,700"
+Islamabad-Karachi,SkyPak,2025-09-19,59,26100
+Lahore-Dubai,BlueWing,18/10/2025,3,81200
+Karachi-Quetta, bluewing ,2025-06-07,18,21600
+lahore - dubai,BlueWing,2025-09-16,26,56100
+Karachi-Quetta,SkyPak,17/05/2025,30,21500
+Lahore-Dubai,CityHop,10/04/2025,20,55700
+Lahore-Dubai,CityHop,16/04/2025,46,42800
+Islamabad-Karachi,BlueWing,2025-06-19,34,250000
+Lahore-Dubai, greenjet ,2025-05-06,34,53800
+Lahore-Dubai,GreenJet,2025-06-13,44,67100
+Lahore-Islamabad,GreenJet,17/01/2025,18,13800
+Islamabad-Karachi,GREENJET,2025-02-16,16,24800
+Lahore-Islamabad,CityHop,2025-06-17,27,"PKR 14,700"
+Islamabad-Karachi,CityHop,2025-10-28,60,20000
+Lahore-Karachi,SkyPak,2025-02-28,44,24200
+Karachi-Quetta,BlueWing,2025-10-13,27,18100
+Lahore-Islamabad,BlueWing,2025-02-11,32,"PKR 13,500"
+Lahore-Dubai,BlueWing,2025-07-19,32,73600
+Islamabad-Karachi,GreenJet,2025-01-09,10,24900
+Islamabad-Karachi,GreenJet,2025-03-27,56,"PKR 24,500"
+Karachi-Quetta,CityHop,09/12/2025,40,17400
+Karachi-Quetta,GREENJET,2025-09-26,39,16900
+Lahore-Karachi, skypak ,2025-04-19,18,30500
+Lahore-Karachi,GreenJet,2025-02-07,40,18000
+Lahore-Dubai,GreenJet,2025-11-18,6,"PKR 59,500"
+Lahore-Karachi,CityHop,28/03/2025,6,25600
+Lahore-Karachi,BlueWing,2025-10-12,18,"PKR 26,900"
+Lahore-Karachi,BlueWing,2025-07-14,20,24700
+Lahore-Dubai,GreenJet,2025-11-16,14,57800
+Lahore-Islamabad,SkyPak,2025-08-26,9,19600
+Lahore-Dubai, greenjet ,2025-08-03,25,70900
+Lahore-Dubai,CityHop,2025-09-13,49,45000
+Lahore-Dubai,SkyPak,2025-05-29,50,60700
+Islamabad-Karachi,GreenJet,2025-01-21,24,24700
+Karachi-Quetta,CityHop,2025-02-08,50,14800
+Islamabad-Karachi,GreenJet,2025-08-30,43,"PKR 27,700"
+Karachi-Quetta,BlueWing,2025-06-23,52,20500
+Lahore-Dubai,SkyPak,2025-06-08,12,
+Islamabad-Karachi, greenjet ,2025-02-13,55,22800
+Lahore-Islamabad,CityHop,2025-04-21,46,11600
+Karachi-Quetta,BlueWing,24/01/2025,9,20200
+Lahore-Islamabad,GreenJet,2025-04-06,28,14200
+Lahore-Karachi,CityHop,2025-10-14,26,17500
+Lahore-Islamabad,GreenJet,07/07/2025,37,15600
+Lahore-Karachi,SkyPak,2025-08-04,26,25000
+Karachi-Quetta, skypak ,2025-10-30,24,18800
+Islamabad-Karachi, bluewing ,2025-03-31,28,22200
+Lahore-Dubai,BLUEWING,2025-05-30,9,77100
+karachi - quetta,GreenJet,2025-12-22,14,22000
+Karachi-Quetta,GreenJet,2025-02-26,17,"PKR 15,600"
+Karachi-Quetta,BlueWing,2025-08-20,43,19300
+Islamabad-Karachi,GreenJet,2025-02-01,1,27800
+Karachi-Quetta,SkyPak,2025-02-21,17,19100
+Islamabad-Karachi,BlueWing,2025-09-30,5,24900
+Lahore-Dubai,BlueWing,2025-03-13,33,"PKR 59,900"
+Karachi-Quetta,BlueWing,2025-04-08,20,18900
+Lahore-Dubai,CityHop,2025-09-12,34,571000
+Lahore-Dubai,GreenJet,2025-04-27,45,57300
+Lahore-Karachi,SkyPak,2025-02-21,21,25100
+lahore - karachi,CityHop,2025-03-06,21,20600
+Lahore-Dubai,CityHop,2025-12-28,36,66300
+Islamabad-Karachi,SkyPak,2025-12-04,53,35900
+Islamabad-Karachi,GreenJet,2025-11-07,13,30400
+Lahore-Karachi,GreenJet,2025-02-23,3,27400
+Lahore-Karachi,BlueWing,05/02/2025,44,15900
+Karachi-Quetta,BlueWing,04/08/2025,46,16400
+Lahore-Karachi,SkyPak,02/07/2025,28,32800
+Islamabad-Karachi,SkyPak,2025-10-31,16,29300
+Lahore-Karachi,CityHop,2025-10-09,59,15800
+Lahore-Karachi,GREENJET,2025-08-21,45,23200
+Lahore-Karachi,CityHop,21/04/2025,56,18500
+Islamabad-Karachi,CITYHOP,2025-04-24,32,20500
+Lahore-Dubai,BlueWing,24/11/2025,8,63100
+Lahore-Dubai,CityHop,2025-10-17,54,495000
+Karachi-Quetta,SkyPak,2025-12-29,23,21300
+Lahore-Islamabad,BlueWing,2025-07-15,39,18300
+lahore - islamabad,SkyPak,2025-01-30,29,17100
+Lahore-Karachi,GreenJet,2025-03-02,50,22600
+Lahore-Karachi,SkyPak,2025-06-29,41,35900
+Lahore-Islamabad,CityHop,2025-12-23,40,"PKR 12,500"
+Lahore-Karachi,SkyPak,2025-08-10,25,
+Islamabad-Karachi,GreenJet,2025-03-13,52,"PKR 23,500"
+Karachi-Quetta,BlueWing,2025-02-25,38,19000
+Lahore-Islamabad,GreenJet,2025-03-08,8,16900
+Lahore-Karachi,SkyPak,2025-10-07,8,28000
+lahore - islamabad,BlueWing,2025-01-25,27,13700
+karachi - quetta,GreenJet,2025-02-26,36,16500
+islamabad - karachi,GreenJet,2025-07-22,5,31500
+Lahore-Karachi,GreenJet,2025-06-07,3,33600
+Lahore-Islamabad,BlueWing,02/09/2025,20,15900
+Karachi-Quetta,CityHop,2025-09-08,25,14700
+Lahore-Dubai,SkyPak,2025-03-23,25,85000
+Lahore-Karachi,BlueWing,26/08/2025,45,25000
+Karachi-Quetta,CityHop,2025-10-21,15,14800
+Lahore-Dubai,BlueWing,2025-11-04,53,61300
+Lahore-Islamabad,GreenJet,2025-01-31,38,13700
+Lahore-Karachi,SkyPak,2025-04-26,2,35800
+Lahore-Karachi,BlueWing,18/01/2025,24,23200
+Karachi-Quetta,BlueWing,2025-01-31,8,24400
+Karachi-Quetta,BLUEWING,2025-02-16,32,16900
+Lahore-Karachi,BlueWing,29/10/2025,41,21100
+Lahore-Islamabad,SkyPak,2025-01-08,6,160000
+Lahore-Dubai,SkyPak,2025-09-13,11,67900
+Lahore-Karachi,BlueWing,2025-09-07,32,25200
+Lahore-Dubai, skypak ,2025-08-19,34,72600
+Lahore-Islamabad,BlueWing,2025-10-12,54,14400
+Islamabad-Karachi,CityHop,2025-11-26,12,"PKR 23,300"
+Lahore-Islamabad,CityHop,2025-06-20,28,16100
+Lahore-Dubai,SkyPak,10/03/2025,22,85000
+Karachi-Quetta,BlueWing,2025-09-01,17,17700
+Lahore-Dubai,GreenJet,2025-06-08,8,79400
+Lahore-Dubai,SkyPak,28/07/2025,11,82700
+Lahore-Karachi,GreenJet,18/10/2025,20,23000
+Lahore-Dubai,GREENJET,2025-02-09,41,54600
+Lahore-Karachi, greenjet ,2025-10-04,41,20700
+Islamabad-Karachi,GreenJet,02/06/2025,50,25900
+Lahore-Islamabad,GreenJet,2025-10-15,15,14000
+Lahore-Islamabad,SkyPak,2025-04-17,53,
+Karachi-Quetta,GreenJet,2025-08-02,54,20300
+Lahore-Islamabad,SKYPAK,2025-06-12,48,18900
+Lahore-Karachi,CityHop,2025-03-14,38,20000
+Islamabad-Karachi,SKYPAK,2025-05-01,57,30200
+Lahore-Karachi,SkyPak,20/04/2025,9,34200
+Islamabad-Karachi,SkyPak,2025-04-07,48,"PKR 28,500"
+Lahore-Dubai,BlueWing,2025-11-01,27,61000
+Karachi-Quetta,GreenJet,15/02/2025,48,14900
+Lahore-Dubai,BlueWing,2025-02-28,11,63000
+Lahore-Karachi,CityHop,03/01/2025,42,17600
+karachi - quetta,SkyPak,2025-03-11,13,23000
+Karachi-Quetta,GreenJet,15/12/2025,11,22800
+Islamabad-Karachi,GreenJet,2025-06-22,2,"PKR 37,400"
+Lahore-Islamabad,SkyPak,2025-04-25,25,19900
+lahore - islamabad,SkyPak,2025-05-30,51,18500
+Lahore-Islamabad,CityHop,2025-04-18,12,14300
+Lahore-Dubai,SkyPak,2025-05-22,43,"PKR 68,300"
+Lahore-Karachi,GreenJet,2025-05-31,49,"PKR 22,600"
+Karachi-Quetta,CityHop,2025-06-02,42,16000
+Islamabad-Karachi,CityHop,2025-06-14,56,25400
+Islamabad-Karachi,GreenJet,2025-05-30,2,"PKR 36,200"
+Lahore-Karachi,CityHop,2025-04-15,26,18700
+Islamabad-Karachi, skypak ,2025-10-31,36,30700
+Lahore-Dubai,CityHop,2025-04-18,28,54200
+Karachi-Quetta,BlueWing,14/03/2025,32,20600
+Karachi-Quetta,SkyPak,2025-10-20,40,19900
+Islamabad-Karachi,SKYPAK,2025-12-04,34,35500
+Islamabad-Karachi,CityHop,05/03/2025,42,18700
+Islamabad-Karachi,BlueWing,09/12/2025,33,30000
+Lahore-Karachi,,2025-09-26,7,24200
+islamabad - karachi,CityHop,2025-04-26,17,23000
+Lahore-Dubai,SkyPak,2025-10-30,22,"PKR 66,800"
+Lahore-Dubai,BlueWing,31/12/2025,22,69400
+Lahore-Islamabad,CityHop,2025-11-10,3,
+Karachi-Quetta,CityHop,2025-01-25,45,17700
+Karachi-Quetta,CITYHOP,2025-06-17,47,19500
+Islamabad-Karachi,GreenJet,2025-09-30,22,"PKR 19,300"
+Lahore-Karachi,CityHop,16/02/2025,19,16400
+Lahore-Dubai,GreenJet,2025-12-25,10,74500
+Islamabad-Karachi,SkyPak,2025-03-02,52,27000
+Karachi-Quetta,CITYHOP,2025-11-22,38,13000
+Lahore-Karachi,SkyPak,2025-04-06,30,27900
+Karachi-Quetta,CityHop,2025-07-24,58,"PKR 16,900"
+Lahore-Dubai, bluewing ,2025-03-04,34,57900
+Lahore-Islamabad,SkyPak,2025-01-24,16,16300
+Karachi-Quetta,CityHop,2025-01-25,19,14400
+Lahore-Dubai,CityHop,2025-09-02,7,51500
+Lahore-Dubai,BlueWing,2025-08-18,16,65300
+Karachi-Quetta,SkyPak,2025-03-25,47,"PKR 19,900"
+Karachi-Quetta,BlueWing,2025-07-27,32,23400
+Lahore-Karachi,SkyPak,2025-03-28,33,30100
+Lahore-Islamabad,CityHop,2025-02-08,1,15400
+lahore - islamabad,CityHop,2025-05-17,46,11200
+Lahore-Islamabad,,2025-10-06,27,12200
+Lahore-Islamabad,BLUEWING,2025-01-02,42,14700
+Lahore-Dubai,SkyPak,23/08/2025,10,89300
+Lahore-Islamabad,BlueWing,30/06/2025,39,17700
+lahore - karachi,SkyPak,2025-10-01,2,27500
+lahore - dubai,CityHop,2025-02-03,49,42200
+Lahore-Karachi,GreenJet,2025-12-17,14,26000
+Karachi-Quetta,GreenJet,2025-08-06,44,"PKR 16,900"
+Lahore-Dubai, greenjet ,2025-12-28,11,81200
+Lahore-Islamabad,GREENJET,2025-12-14,25,18000
+Lahore-Dubai,SkyPak,2025-08-01,26,85700
+lahore - dubai,CityHop,2025-02-04,45,43800
+Lahore-Karachi,BlueWing,2025-12-05,57,"PKR 28,800"
+lahore - karachi,GreenJet,2025-01-22,20,21000
+Lahore-Dubai,CityHop,2025-02-04,58,"PKR 39,900"
+Lahore-Dubai,BlueWing,2025-05-02,12,"PKR 73,000"
+Lahore-Islamabad,SKYPAK,2025-02-21,4,19500
+Islamabad-Karachi,CITYHOP,2025-12-21,38,26700
+Islamabad-Karachi,BLUEWING,2025-04-02,11,27500
+lahore - karachi,CityHop,2025-06-15,6,27300
+Lahore-Islamabad,GreenJet,2025-10-30,43,11800
+Lahore-Karachi, cityhop ,2025-03-08,19,21400
+Islamabad-Karachi,SkyPak,2025-11-10,57,25100
+Lahore-Dubai,BlueWing,2025-09-05,32,57900
+Lahore-Karachi, bluewing ,2025-04-14,46,20800
+Karachi-Quetta,GreenJet,03/01/2025,7,21300
+Lahore-Karachi,BlueWing,2025-10-22,54,23100
+lahore - dubai,SkyPak,2025-09-05,24,70600
+Lahore-Dubai,BlueWing,2025-04-13,55,56400
+Lahore-Karachi,SkyPak,2025-09-11,10,"PKR 24,100"
+Islamabad-Karachi,CITYHOP,2025-11-08,8,24900
+Lahore-Dubai,GreenJet,2025-08-27,50,"PKR 52,400"
+Lahore-Islamabad, greenjet ,2025-08-05,47,15200
+Lahore-Dubai,GreenJet,2025-10-02,15,57300
+Lahore-Islamabad, bluewing ,2025-11-22,15,17900
+Lahore-Karachi,SKYPAK,2025-12-18,33,30100
+Karachi-Quetta,CityHop,2025-04-21,10,16000
+Islamabad-Karachi,GreenJet,29/10/2025,40,21500
+Lahore-Islamabad,CityHop,2025-08-29,13,16800
+Lahore-Islamabad,GreenJet,13/02/2025,60,12300
+Lahore-Islamabad,BlueWing,2025-02-11,17,14800
+Lahore-Karachi,BlueWing,2025-02-07,45,21200
+Lahore-Dubai,BlueWing,2025-06-09,13,"PKR 80,900"
+Islamabad-Karachi,GreenJet,2025-04-26,51,24400
+Lahore-Islamabad,BlueWing,2025-11-02,58,14400
+Islamabad-Karachi,GreenJet,26/12/2025,19,32400
+Lahore-Islamabad,SKYPAK,2025-08-31,10,24100
+lahore - dubai,BlueWing,2025-03-15,6,81300
+Lahore-Islamabad,GreenJet,07/09/2025,53,12900
+Karachi-Quetta,CityHop,2025-07-31,57,16300
+Lahore-Dubai,BlueWing,2025-03-07,51,70100
+Lahore-Islamabad,CityHop,22/07/2025,20,13500
+Lahore-Islamabad,GreenJet,19/08/2025,27,14800
+Lahore-Karachi,SkyPak,2025-05-11,6,33200
+Lahore-Dubai,BlueWing,29/06/2025,60,77000
+Lahore-Islamabad,GreenJet,2025-05-16,46,12900
+Lahore-Dubai,SkyPak,2025-04-02,20,
+Lahore-Karachi,GreenJet,2025-09-29,32,"PKR 19,500"
+Islamabad-Karachi,GreenJet,2025-10-21,56,18900
+Lahore-Dubai,CityHop,02/07/2025,48,50900
+Lahore-Karachi,BlueWing,2025-02-25,25,
+Islamabad-Karachi,BlueWing,2025-02-04,46,24000
+Lahore-Karachi,SkyPak,2025-07-17,19,32200
+Islamabad-Karachi,GreenJet,2025-04-16,52,21400
+Karachi-Quetta,GreenJet,2025-04-12,5,21800
+Lahore-Islamabad,CityHop,2025-08-31,23,11600
+lahore - islamabad,SkyPak,2025-07-26,44,23500
+Lahore-Islamabad,CityHop,2025-11-13,20,10800
+Lahore-Islamabad,CityHop,22/07/2025,20,13500
+Islamabad-Karachi,GreenJet,2025-06-28,7,"PKR 34,900"
+Lahore-Islamabad,CityHop,2025-06-12,25,14900
+Lahore-Dubai, greenjet ,2025-02-12,58,40900
+Lahore-Islamabad,GreenJet,2025-11-07,57,14900
+Lahore-Dubai,CITYHOP,2025-10-12,10,54000
+Lahore-Dubai,BlueWing,13/07/2025,50,82100
+Karachi-Quetta,BlueWing,2025-09-21,5,"PKR 23,300"
+Lahore-Dubai,BlueWing,2025-11-26,28,58900
+Islamabad-Karachi,SkyPak,2025-05-17,60,30700
+Islamabad-Karachi,SKYPAK,2025-11-28,4,39800
+Islamabad-Karachi,SKYPAK,2025-11-28,4,39800
+Karachi-Quetta,CityHop,2025-07-08,13,20800
+Islamabad-Karachi,CityHop,2025-12-20,23,26000
+Lahore-Karachi,SkyPak,31/01/2025,60,26900
+Lahore-Islamabad,BlueWing,2025-02-18,28,13400
+Lahore-Karachi,CityHop,2025-02-26,33,16700
+Karachi-Quetta,CityHop,02/02/2025,4,17400
+Karachi-Quetta,BlueWing,2025-05-20,13,
+Lahore-Dubai,SkyPak,2025-06-08,9,100700
+Islamabad-Karachi,GreenJet,27/10/2025,1,28100
+Islamabad-Karachi,SkyPak,2025-05-27,7,38100
+Karachi-Quetta,GreenJet,2025-02-21,60,17400
+Islamabad-Karachi,CityHop,2025-09-07,45,"PKR 20,700"
+Lahore-Islamabad,BlueWing,2025-03-28,19,16200
+Lahore-Dubai,GREENJET,2025-06-02,25,60800
+Lahore-Karachi,BlueWing,2025-01-07,4,28200
+lahore - islamabad,BlueWing,2025-05-10,51,14500
+Lahore-Islamabad,BlueWing,2025-12-01,2,21100
+Lahore-Islamabad,CITYHOP,2025-10-18,48,12800
+karachi - quetta,CityHop,2025-06-13,44,18500
+Karachi-Quetta,SkyPak,2025-10-25,45,22500
+Karachi-Quetta, skypak ,2025-02-04,11,22400
+Lahore-Dubai,GreenJet,2025-03-26,50,53500
+lahore - karachi,SkyPak,2025-07-26,8,41700
+Lahore-Dubai,BlueWing,2025-04-27,28,"PKR 62,000"
+Karachi-Quetta,CityHop,2025-09-29,18,15100
+Lahore-Karachi, greenjet ,2025-06-09,16,26200
+Islamabad-Karachi,GREENJET,2025-12-22,45,27700
+Karachi-Quetta,BlueWing,2025-02-14,18,19300
+Lahore-Islamabad,SkyPak,2025-11-27,7,"PKR 18,900"
+Karachi-Quetta,SkyPak,2025-07-19,23,
+Lahore-Karachi,BlueWing,14/06/2025,18,31500
+Lahore-Karachi,SkyPak,2025-09-09,58,22000
+Lahore-Islamabad,CityHop,05/02/2025,40,11100
+Lahore-Islamabad,BlueWing,2025-09-24,58,13300
+lahore - karachi,GreenJet,2025-11-21,25,25000
+Karachi-Quetta,CityHop,2025-05-07,58,15700
+Lahore-Karachi, bluewing ,2025-12-05,14,32000
+Karachi-Quetta,SkyPak,2025-07-17,3,33400
+Lahore-Islamabad,BlueWing,2025-07-04,23,"PKR 17,200"
+Karachi-Quetta,BlueWing,2025-03-29,35,22100
+Lahore-Dubai,CityHop,2025-10-31,51,42700
+Islamabad-Karachi,BlueWing,2025-04-25,35,26800
+Lahore-Islamabad,GREENJET,2025-08-20,11,16000
+Karachi-Quetta,CityHop,21/06/2025,19,20900
+Karachi-Quetta,BlueWing,2025-06-01,50,24500
+Karachi-Quetta,GreenJet,2025-10-11,1,22800
+Lahore-Karachi,BlueWing,2025-05-15,18,"PKR 22,900"
+Islamabad-Karachi,BlueWing,2025-04-14,4,28200
+Islamabad-Karachi,GreenJet,2025-01-09,39,21000
+Islamabad-Karachi,CityHop,2025-07-13,20,"PKR 26,900"
+Karachi-Quetta,CityHop,02/02/2025,4,17400
+Lahore-Karachi,BlueWing,08/06/2025,36,31500
+Lahore-Islamabad,BlueWing,2025-01-16,46,13500
+Lahore-Karachi,CITYHOP,2025-12-20,10,29300
+Karachi-Quetta,BlueWing,2025-10-08,43,17600
+lahore - dubai,BlueWing,2025-02-03,51,46600
+Lahore-Islamabad, skypak ,2025-10-05,5,17100
+Lahore-Karachi,,2025-04-23,60,21700
+Lahore-Islamabad,GreenJet,2025-11-21,46,14000
+Lahore-Islamabad,SKYPAK,2025-12-17,31,19100
+Islamabad-Karachi,GreenJet,2025-03-24,58,
+Lahore-Dubai,BlueWing,2025-09-01,33,55200
+Lahore-Dubai,GreenJet,19/09/2025,24,56600
+islamabad - karachi,CityHop,2025-01-17,20,21700
+Lahore-Karachi,SkyPak,2025-08-06,18,30000
+Islamabad-Karachi,SKYPAK,2025-01-04,11,29600
+Lahore-Islamabad,SkyPak,2025-10-08,4,18800
+Lahore-Dubai,SkyPak,26/03/2025,16,77400
+Lahore-Karachi,SkyPak,2025-12-01,37,"PKR 28,200"
+Lahore-Dubai,SkyPak,2025-02-22,22,"PKR 68,200"
+Karachi-Quetta,BlueWing,2025-12-13,3,"PKR 30,500"
+lahore - islamabad,CityHop,2025-01-20,16,11800
+Islamabad-Karachi,CityHop,21/10/2025,33,17700
+Lahore-Islamabad,CityHop,2025-10-01,21,11400
+karachi - quetta,BlueWing,2025-03-13,16,18600
+Lahore-Karachi,GreenJet,2025-10-21,44,18200
+Islamabad-Karachi, greenjet ,2025-02-01,1,29700
+karachi - quetta,CityHop,2025-11-09,22,19100
+Lahore-Karachi,SkyPak,02/07/2025,28,32800
+Lahore-Karachi,SkyPak,2025-07-28,40,
+Lahore-Islamabad,BlueWing,22/11/2025,33,14800
+Lahore-Islamabad,SkyPak,2025-02-06,59,"PKR 13,900"
+Islamabad-Karachi,CityHop,2025-02-17,9,21300
+Karachi-Quetta,SkyPak,2025-12-04,44,"PKR 27,000"
+Lahore-Karachi,BlueWing,2025-11-05,49,21400
+Karachi-Quetta,GreenJet,2025-06-23,8,26000
+Lahore-Dubai,CityHop,02/03/2025,42,49700
+Karachi-Quetta,CityHop,2025-01-08,15,15900
+Karachi-Quetta,CityHop,2025-07-30,34,15800
+Lahore-Islamabad,GreenJet,2025-05-28,12,14400
+Islamabad-Karachi,BlueWing,2025-08-09,45,24700
+Karachi-Quetta,GreenJet,2025-02-22,11,16500
+Lahore-Karachi,CityHop,2025-05-03,51,21200
